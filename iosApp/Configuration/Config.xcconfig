@@ -1,0 +1,4 @@
+TEAM_ID=
+BUNDLE_ID=com.snowpm.app.news.News-KMP-App
+APP_NAME=News-KMP-App
+GOOGLE_SERVICE=GoogleService-Info.plist
